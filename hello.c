@@ -2,5 +2,5 @@
 int main(void)
 {
 printf("Bye bye YASSINE IS GOING DARK\n");
-return0:
+return0;
 }
